@@ -21,4 +21,4 @@ Here are the core technologies and frameworks I work with:
 
 ---
 
-💡 **Random Fact of the Day:** *When a Hawaiian woman wears a flower over her left ear, it means that she is not available.*
+💡 **Random Fact of the Day:** *The Minneapolis phone book has 21 pages of Andersons.*
