@@ -21,4 +21,4 @@ Here are the core technologies and frameworks I work with:
 
 ---
 
-💡 **Random Fact of the Day:** *The Minneapolis phone book has 21 pages of Andersons.*
+💡 **Random Fact of the Day:** *PEZ candy even comes in a Coffee flavor.*
