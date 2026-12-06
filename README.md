@@ -21,4 +21,4 @@ Here are the core technologies and frameworks I work with:
 
 ---
 
-💡 **Random Fact of the Day:** *PEZ candy even comes in a Coffee flavor.*
+💡 **Random Fact of the Day:** *The male seahorse carries the eggs until they hatch instead of the female.*
