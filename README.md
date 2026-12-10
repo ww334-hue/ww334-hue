@@ -21,4 +21,4 @@ Here are the core technologies and frameworks I work with:
 
 ---
 
-💡 **Random Fact of the Day:** *Cranberries are sorted for ripeness by bouncing them; a fully ripened cranberry can be dribbled like a basketball.  *
+💡 **Random Fact of the Day:** *The world record for spitting a watermelon seed is 65 feet 4 inches.*
