@@ -21,4 +21,4 @@ Here are the core technologies and frameworks I work with:
 
 ---
 
-💡 **Random Fact of the Day:** *The world record for spitting a watermelon seed is 65 feet 4 inches.*
+💡 **Random Fact of the Day:** *The Great Wall of China is the only man-made structure visible from space.*
