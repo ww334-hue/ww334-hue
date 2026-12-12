@@ -21,4 +21,4 @@ Here are the core technologies and frameworks I work with:
 
 ---
 
-💡 **Random Fact of the Day:** *The Great Wall of China is the only man-made structure visible from space.*
+💡 **Random Fact of the Day:** *Mike Nesmith`s (the guitarist of The Monkeys) mom invented White Out.*
