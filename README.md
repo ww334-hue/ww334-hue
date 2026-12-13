@@ -21,4 +21,4 @@ Here are the core technologies and frameworks I work with:
 
 ---
 
-💡 **Random Fact of the Day:** *Mike Nesmith`s (the guitarist of The Monkeys) mom invented White Out.*
+💡 **Random Fact of the Day:** *Approximately every seven minutes of every day, someone in an aerobics class pulls their hamstring.*
