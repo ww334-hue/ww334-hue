@@ -21,4 +21,4 @@ Here are the core technologies and frameworks I work with:
 
 ---
 
-💡 **Random Fact of the Day:** *Approximately every seven minutes of every day, someone in an aerobics class pulls their hamstring.*
+💡 **Random Fact of the Day:** *Hong Kong holds the most Rolls Royce’s per capita.*
