@@ -21,4 +21,4 @@ Here are the core technologies and frameworks I work with:
 
 ---
 
-💡 **Random Fact of the Day:** *The Philippines has about 7,100 islands, of which only about 460 are more than 1 square mile in area.*
+💡 **Random Fact of the Day:** *In Vermont, the ratio of cows to people is 10:1*
