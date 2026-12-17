@@ -21,4 +21,4 @@ Here are the core technologies and frameworks I work with:
 
 ---
 
-💡 **Random Fact of the Day:** *In Vermont, the ratio of cows to people is 10:1*
+💡 **Random Fact of the Day:** *Your skull is made up of 29 different bones.*
