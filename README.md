@@ -21,4 +21,4 @@ Here are the core technologies and frameworks I work with:
 
 ---
 
-💡 **Random Fact of the Day:** *Elephants only sleep for two hours each day.*
+💡 **Random Fact of the Day:** *Fictional/horror writer Stephen King sleeps with a nearby light on to calm his fear of the dark. *
