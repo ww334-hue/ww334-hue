@@ -21,4 +21,4 @@ Here are the core technologies and frameworks I work with:
 
 ---
 
-💡 **Random Fact of the Day:** *Fictional/horror writer Stephen King sleeps with a nearby light on to calm his fear of the dark. *
+💡 **Random Fact of the Day:** *Crocodiles and alligators are surprisingly fast on land.  Although they are rapid, they are not agile.  So, if being chased by one, run in a zigzag line to lose him or her.*
