@@ -21,4 +21,4 @@ Here are the core technologies and frameworks I work with:
 
 ---
 
-💡 **Random Fact of the Day:** *John Lennon’s first girlfriend was named Thelma Pickles.*
+💡 **Random Fact of the Day:** *Ten percent of the Russian government`s income comes from the sale of vodka.*
