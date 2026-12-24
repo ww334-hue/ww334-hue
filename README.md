@@ -21,4 +21,4 @@ Here are the core technologies and frameworks I work with:
 
 ---
 
-💡 **Random Fact of the Day:** *Ten percent of the Russian government`s income comes from the sale of vodka.*
+💡 **Random Fact of the Day:** *The “spot” on the 7-Up logo comes from its inventor who had red eyes. He was an albino.*
