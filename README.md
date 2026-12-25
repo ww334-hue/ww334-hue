@@ -21,4 +21,4 @@ Here are the core technologies and frameworks I work with:
 
 ---
 
-💡 **Random Fact of the Day:** *The “spot” on the 7-Up logo comes from its inventor who had red eyes. He was an albino.*
+💡 **Random Fact of the Day:** *In golf, a ‘Bo Derek’ is a score of 10.*
