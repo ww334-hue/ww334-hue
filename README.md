@@ -21,4 +21,4 @@ Here are the core technologies and frameworks I work with:
 
 ---
 
-💡 **Random Fact of the Day:** *In golf, a ‘Bo Derek’ is a score of 10.*
+💡 **Random Fact of the Day:** *The dot over the letter “i” is called a tittle.*
