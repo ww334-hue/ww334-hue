@@ -21,4 +21,4 @@ Here are the core technologies and frameworks I work with:
 
 ---
 
-💡 **Random Fact of the Day:** *The dot over the letter “i” is called a tittle.*
+💡 **Random Fact of the Day:** *When possums are playing `possum`, they are not "playing." They actually pass out from sheer terror.*
