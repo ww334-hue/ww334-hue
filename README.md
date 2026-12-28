@@ -21,4 +21,4 @@ Here are the core technologies and frameworks I work with:
 
 ---
 
-💡 **Random Fact of the Day:** *When possums are playing `possum`, they are not "playing." They actually pass out from sheer terror.*
+💡 **Random Fact of the Day:** *Lightning strikes the earth about 8 million times a day.*
