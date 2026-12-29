@@ -21,4 +21,4 @@ Here are the core technologies and frameworks I work with:
 
 ---
 
-💡 **Random Fact of the Day:** *Lightning strikes the earth about 8 million times a day.*
+💡 **Random Fact of the Day:** *The average North American will eat 35,000 cookies during their life span.*
